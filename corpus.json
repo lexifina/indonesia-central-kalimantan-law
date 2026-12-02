@@ -1,0 +1,21 @@
+{
+ "corpus": "id/central-kalimantan/acts",
+ "path": "indonesia/central-kalimantan/acts",
+ "acts": 39,
+ "future_branch": "future",
+ "publisher": "JDIH Provinsi Kalimantan Tengah (Biro Hukum Sekretariat Daerah Provinsi Kalimantan Tengah)",
+ "name": "Central Kalimantan (Indonesia)",
+ "code": "ID-KT",
+ "language": "id",
+ "coverage": "39 acts, 39 dated versions from 2007-04-18 to 2025-07-07; each act as enacted, later changes not applied",
+ "history": "as-enacted",
+ "history_from": "2007-04-18",
+ "record_to": "2026-10-31",
+ "checked_on": "2026-10-31",
+ "record_note": "Publisher: JDIH Provinsi Kalimantan Tengah (Biro Hukum Sekretariat Daerah Provinsi Kalimantan Tengah).",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/pasal-0*([0-9]+[a-z]?)\\.md",
+  "cites": "Pasal {n}([^0-9a-zA-Z]|$)"
+ }
+}
